@@ -42,6 +42,17 @@ Once Sphinx is configured appropriately, add `sphinx_markdown_tables` to `extens
 For more information on Sphinx and markdown, see the
 [Sphinx documentation.](http://www.sphinx-doc.org/en/master/usage/markdown.html)
 
+## Example
+
+In a Markdown source file, leave a blank line before and after the table.
+The second row separates the header from the data. A trailing colon
+right-aligns the values in the second column.
+
+    | Format   | Files |
+    | -------- | ----: |
+    | Markdown |    12 |
+    | HTML     |     3 |
+
 ## License
 This project is available under the GPLv3 license. For other licensing arrangements contact
 [Ryan Fox.](https://foxrow.com)
